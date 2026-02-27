@@ -1,0 +1,21 @@
+Start Program
+
+Display Welcome Message
+
+Initialize random number generator
+Generate first random number between 100 and 999.
+Generate second random number between 100 and 999.
+
+Display the first number.
+Display the plus sign and second number.
+Display separator line.
+
+Prompt user to press ENTER to see the answer.
+Pause program until ENTER is pressed.
+
+Calculate the sum of the two numbers.
+
+Display the addition problem again.
+Display the correct answer.
+
+End Program
